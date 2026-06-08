@@ -1,0 +1,11 @@
+A api roda na pota 3000.
+
+cd crud-api
+npm run start:dev
+
+Para o Frond-end:
+cd crud-frontend
+npm run dev -- -p 3001
+
+
+O frontend RODA NA PORTA  3001
